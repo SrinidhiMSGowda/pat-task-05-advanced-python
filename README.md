@@ -16,6 +16,12 @@ python3 main.py
 pip install pylint && pylint main.py
 ```
 
+## Status
+- All six parts are implemented and each one prints its input and result.
+- Parts 1-6 use `filter`/`map`, `reduce`, a list comprehension with a lambda, lambdas for the number and date checks, and `reduce` with a lambda for Fibonacci.
+- Each part is demonstrated with at least two inputs.
+- `pylint main.py` gives **10.00/10**.
+
 ## Rules (from the task doc)
 - [ ] All code in `main.py`, new GitHub repo, submit the repo URL
 - [ ] Written by you - AI tools are forbidden (zero marks if detected)
